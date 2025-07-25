@@ -27,4 +27,3 @@ literacy_skills (Child Table)
 | sentence_formation    | TEXT      |                                      |
 | narrative_skills      | TEXT      |                                      |
 | grammar_usage         | TEXT      |                                      |
-I
