@@ -42,3 +42,18 @@ fine_motor_skills (Child Table)
 | buttoning             | TEXT      |                                         |
 | coloring_inside_lines | TEXT      |                                         |
 | hand_eye_coordination | TEXT      |                                         |
+
+
+math_skills (Child Table)
+
+| Column Name             | Data Type | Description                            |
+|--------------------------|-----------|----------------------------------------|
+| skill_id                | INT (PK)  | Unique math record ID                  |
+| student_id              | INT (FK)  | Linked student ID                      |
+| date                    | DATE      | Date of assessment                     |
+| counting                | TEXT      | e.g. Developing/Proficient             |
+| number_recognition      | TEXT      |                                        |
+| shapes_identification   | TEXT      |                                        |
+| pattern_recognition     | TEXT      |                                        |
+| simple_addition         | TEXT      |                                        |
+| measurement_concepts    | TEXT      |                                        |
