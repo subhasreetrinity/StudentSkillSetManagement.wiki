@@ -27,3 +27,18 @@ literacy_skills (Child Table)
 | sentence_formation    | TEXT      |                                      |
 | narrative_skills      | TEXT      |                                      |
 | grammar_usage         | TEXT      |                                      |
+
+
+fine_motor_skills (Child Table)
+
+| Column Name           | Data Type | Description                             |
+|------------------------|-----------|-----------------------------------------|
+| skill_id              | INT (PK)  | Unique motor record ID                  |
+| student_id            | INT (FK)  | Linked student ID                       |
+| date                  | DATE      | Date of assessment                      |
+| pencil_grasp          | TEXT      | e.g. Not Started/Practicing/Proficient |
+| cutting_skills        | TEXT      |                                         |
+| tracing_shapes        | TEXT      |                                         |
+| buttoning             | TEXT      |                                         |
+| coloring_inside_lines | TEXT      |                                         |
+| hand_eye_coordination | TEXT      |                                         |
