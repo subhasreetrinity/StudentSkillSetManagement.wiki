@@ -1,4 +1,4 @@
-
+students (Parent Table)
 | Column Name      | Data Type  | Description                 |
 |------------------|------------|-----------------------------|
 | student_id       | INT (PK)   | Unique identifier           |
