@@ -27,5 +27,3 @@ date_of_birth | DATE | Student’s birth date
 enrollment_date | DATE | Date of joining the program
 gender | TEXT | Gender of the student
 
-
-<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Helvetica; color: #2a4b7e"><b>Technical Details</b></p>
