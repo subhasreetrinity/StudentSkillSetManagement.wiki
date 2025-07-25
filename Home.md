@@ -1,5 +1,5 @@
 <p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Helvetica; color: #2a4b7e"><b>Overview</b></p>
-<p style="margin: 0.0px 0.0px 10.0px 0.0px; font: 11.0px Helvetica; color: #000000">The Student Skillset Management System (SSMS) is a digital tracking tool designed to replace the traditional paper-based recording of early childhood student developmental progress. <br>
+<p style="margin: 0.0px 0.0px 10.0px 0.0px; font: 11.0px Helvetica; color: #000000">The Student Skillset Management System is a digital tracking tool designed to replace the traditional paper-based recording of early childhood student developmental progress. <br>
 </p>
 <p style="margin: 0.0px 0.0px 10.0px 0.0px; font: 11.0px Helvetica; color: #000000">The system enables educators to:</p>
 <p style="margin: 0.0px 0.0px 10.0px 0.0px; font: 11.0px Helvetica; color: #000000">- Record and update student progress in literacy, fine motor, and math skills.</p>
