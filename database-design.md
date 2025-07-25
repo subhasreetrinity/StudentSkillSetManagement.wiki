@@ -1,8 +1,13 @@
-<head></head><h2 data-start="1720" data-end="1741" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Database Design</h2><p data-start="1743" data-end="1810" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">The following table structure underpins the system’s functionality:</p><h3 data-start="1812" data-end="1851" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">1.<span class="Apple-converted-space"> </span><code data-start="1819" data-end="1836">student_details</code><span class="Apple-converted-space"> </span>(Parent Table)</h3><div class="_tableContainer_80l1q_1" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);"><div tabindex="-1" class="_tableWrapper_80l1q_14 group flex w-fit flex-col-reverse">
+<head></head>
 Column Name | Data Type | Description
 -- | -- | --
 student_id | INT (PK) | Unique identifier
 name | TEXT | Full name of the student
+date_of_birth | DATE | Student’s birth date
+enrollment_date | DATE | Date of joining the program
+gender | TEXT | Gender of the student
+
+
 date_of_birth | DATE | Student’s birth date
 enrollment_date | DATE | Date of joining the program
 gender | TEXT | Gender of the student
